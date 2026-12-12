@@ -1,0 +1,4 @@
+Records read: 344
+Records rejected: 2
+Records written: 5
+Elapsed time: 0.0017 seconds
