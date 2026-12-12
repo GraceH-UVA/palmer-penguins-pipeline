@@ -82,3 +82,5 @@ The pipeline produces five summary records, grouped by species and island, conta
 ## Credits
 
 Dataset: [Palmer Penguins](https://github.com/allisonhorst/palmerpenguins)
+
+Code: Original implementation developed for the DS2022 Data Project 1 assignment.
