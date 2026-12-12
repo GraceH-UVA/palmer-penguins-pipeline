@@ -47,12 +47,12 @@ The output is saved to `output/penguin_summary.csv` in the project directory.
 
 The published image is available through GitHub Container Registry:
 
-`ghcr.io/graceh-uva/palmer-penguins-pipeline:1.0.0`
+`ghcr.io/graceh-uva/palmer-penguins-pipeline:1.0.1`
 
 To run the published image directly:
 
 ```bash
-docker run --rm -v "$(pwd)/output:/app/output" ghcr.io/graceh-uva/palmer-penguins-pipeline:1.0.0
+docker run --rm -v "$(pwd)/output:/app/output" ghcr.io/graceh-uva/palmer-penguins-pipeline:1.0.1
 ```
 
 This allows users to run the pipeline without building the Docker image themselves.
